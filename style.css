@@ -1,0 +1,117 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Times New Roman', Times, serif;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between; /* pushes left and right apart */
+    align-items: center;
+    background: lemonchiffon;
+    padding: 16px 32px; /*top right bottom left*/
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    max-width: 1200px;
+    margin: 0 auto 40px auto;
+}
+
+
+
+/*class selector for nav name only*/
+.nav-name{
+font-size: 1.6rem;
+font-weight: 700;
+color: goldenrod; 
+letter-spacing: 0.3px;
+
+}
+
+.nav-links{
+    display: flex;
+    gap: 34px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: maroon;
+    transition: color 0.2s ease;
+    padding: 6px 0;
+    
+}
+
+/*hover effect over individual class*/
+.nav-links a:hover{
+    color: red;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgb(56, 85, 60);
+    background: #f0f0f0;
+}
+
+
+/*Body section*/
+body{
+    background: rgb(153, 153, 93);
+    padding: 20px;
+}
+
+.bio-container{
+    display: flex;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgb(247, 255, 252);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 4px 20px rgba(red, green, blue, alpha);
+    align-items: center;
+}
+
+.image-side{
+    flex:1;
+    text-align: center;
+}
+
+.profile-image{
+ height: auto;
+ background: cadetblue;
+ aspect-ratio: 1/1;
+ object-fit: cover;
+ transition: 0.3s ease;
+ border-radius: 24px;
+}
+
+.profile-image:hover{
+    transform: scale(1.02);
+}
+ 
+.about-me {
+    flex: 1.2;
+}
+
+.about-me h2{
+    font-size: 2.2rem;
+    font-weight: 700px;
+    color: rgb(231, 148, 40);
+    margin-bottom: 28px;
+    padding-left: 18px;
+    border-left: 5px solid #555;
+}
+
+.about-me p{
+    font-size: 1.07rem;
+    line-height: 1.5;
+}
+
+.quote{
+    margin-top: 24px;
+font-style: italic;
+color: rgb(148, 92, 19);
+font-weight: 550;
+padding: 15px;
+border-top: 2px solid #555;
+}
